@@ -80,26 +80,20 @@ I bridge the gap between AI integration and full-stack implementation. I don't j
   <tr>
     <td width="50%" valign="top">
       <h3>⚖️ <a href="https://github.com/Sharan-Sanadi/Kaamproof">KaamProof AI</a></h3>
-      <img src="https://img.shields.io/badge/CivicTech-AI--Powered-F45B20?style=flat-square"/>
-      <img src="https://img.shields.io/badge/IBM%20Bobathon%202026-Prototype-052FAD?style=flat-square"/>
-      <img src="https://img.shields.io/badge/Tests-292%20Passing-10B981?style=flat-square"/>
+      <img src="https://img.shields.io/badge/AI--Powered-Gig%20Worker%20Advocacy-F45B20?style=flat-square"/>
+      <img src="https://img.shields.io/badge/IBM%20Bobathon-Prototype-052FAD?style=flat-square"/>
       <br/><br/>
-      An evidence-first grievance preparation &amp; deterministic payout reconciliation platform for gig workers. Features dual portals (Worker Portal &amp; Admin Investigation Workspace with a 7-point readiness audit), zero-LLM decimal currency math, a 6-agent IBM watsonx Orchestrate pipeline, multi-tone statutory notice drafting with 3-point worker sign-off, EN/KN/HI multilingual parity, and vector A4 PDF/CSV/TXT dossier exports, plus an Expo mobile app and Docker/Kubernetes deployment.
+      An evidence-first grievance preparation and deterministic payout reconciliation platform for gig workers, featuring dual worker/admin portals, multi-agent IBM watsonx orchestration, multilingual support, and exportable case dossiers.
       <br/><br/>
-      <img src="https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
-      <img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
       <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Clerk-6C47FF?style=flat-square&logo=clerk&logoColor=white"/>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
       <img src="https://img.shields.io/badge/IBM_watsonx-052FAD?style=flat-square&logo=ibm&logoColor=white"/>
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Clerk-6C47FF?style=flat-square&logo=clerk&logoColor=white"/>
       <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/>
     </td>
     <td width="50%" valign="top">
       <h3>🛡️ <a href="https://yatra-shield-eta.vercel.app/">YatraShield</a></h3>
