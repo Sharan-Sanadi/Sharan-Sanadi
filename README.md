@@ -2,10 +2,10 @@
 <table>
 <tr>
 <td valign="top">
-<img src="./ascii.svg" width="370" alt="ASCII Portrait"/>
+<img src="./ascii.svg" width="400" alt="Terminal Portrait"/>
 </td>
 <td valign="top">
-<img src="./info-card.svg" width="490" alt="Terminal Info Card"/>
+<img src="./info-card.svg" width="460" alt="Terminal Info Card"/>
 </td>
 </tr>
 </table>
