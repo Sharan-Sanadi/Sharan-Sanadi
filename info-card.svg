@@ -45,20 +45,20 @@ Sharan-Sanadi@github: ~$ neofetch
 <text x="20" y="272" fill="#58a6ff">── Projects ──────────────────</text>
 
 <circle cx="24" cy="289" r="2.5" fill="#3fb950"/>
-<a href="https://yatra-shield-eta.vercel.app/" xlink:href="https://yatra-shield-eta.vercel.app/" target="_blank"><text x="34" y="293" fill="#c9d1d9">YatraShield</text></a>
-<text x="48" y="307" fill="#7d8590">↳ AI Tourist Safety</text>
+<a href="https://github.com/Sharan-Sanadi/Kaamproof" xlink:href="https://github.com/Sharan-Sanadi/Kaamproof" target="_blank"><text x="34" y="293" fill="#c9d1d9">KaamProof AI</text></a>
+<text x="48" y="307" fill="#7d8590">↳ Gig Worker AI</text>
 
 <circle cx="24" cy="323" r="2.5" fill="#3fb950"/>
-<a href="https://cogniflow-ai.vercel.app/" xlink:href="https://cogniflow-ai.vercel.app/" target="_blank"><text x="34" y="327" fill="#c9d1d9">CogniFlow AI</text></a>
-<text x="48" y="341" fill="#7d8590">↳ Accessibility Platform</text>
+<a href="https://yatra-shield-eta.vercel.app/" xlink:href="https://yatra-shield-eta.vercel.app/" target="_blank"><text x="34" y="327" fill="#c9d1d9">YatraShield</text></a>
+<text x="48" y="341" fill="#7d8590">↳ AI Tourist Safety</text>
 
 <circle cx="24" cy="357" r="2.5" fill="#3fb950"/>
-<text x="34" y="361" fill="#c9d1d9">Credit Card Fraud Detection</text>
-<text x="48" y="375" fill="#7d8590">↳ ML Fraud Detection</text>
+<a href="https://github.com/Sharan-Sanadi/agnidrishti-ai" xlink:href="https://github.com/Sharan-Sanadi/agnidrishti-ai" target="_blank"><text x="34" y="361" fill="#c9d1d9">Agnidrishti</text></a>
+<text x="48" y="375" fill="#7d8590">↳ Industrial Fire AI</text>
 
 <circle cx="24" cy="391" r="2.5" fill="#3fb950"/>
-<a href="https://github.com/Sharan-Sanadi/agnidrishti-ai" xlink:href="https://github.com/Sharan-Sanadi/agnidrishti-ai" target="_blank"><text x="34" y="395" fill="#c9d1d9">Agnidrishti</text></a>
-<text x="48" y="409" fill="#7d8590">↳ Industrial Fire AI</text>
+<a href="https://cogniflow-ai.vercel.app/" xlink:href="https://cogniflow-ai.vercel.app/" target="_blank"><text x="34" y="395" fill="#c9d1d9">CogniFlow AI</text></a>
+<text x="48" y="409" fill="#7d8590">↳ Accessibility Platform</text>
 
 <text x="250" y="332" fill="#58a6ff">── Highlights ───────────────</text>
 <text x="250" y="352" fill="#c9d1d9">🏆 Oracle Agentic AI Cert</text>

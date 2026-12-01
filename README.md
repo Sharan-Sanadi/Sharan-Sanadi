@@ -79,6 +79,29 @@ I bridge the gap between AI integration and full-stack implementation. I don't j
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3>⚖️ <a href="https://github.com/Sharan-Sanadi/Kaamproof">KaamProof AI</a></h3>
+      <img src="https://img.shields.io/badge/CivicTech-AI--Powered-F45B20?style=flat-square"/>
+      <img src="https://img.shields.io/badge/IBM%20Bobathon%202026-Prototype-052FAD?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Tests-292%20Passing-10B981?style=flat-square"/>
+      <br/><br/>
+      An evidence-first grievance preparation &amp; deterministic payout reconciliation platform for gig workers. Features dual portals (Worker Portal &amp; Admin Investigation Workspace with a 7-point readiness audit), zero-LLM decimal currency math, a 6-agent IBM watsonx Orchestrate pipeline, multi-tone statutory notice drafting with 3-point worker sign-off, EN/KN/HI multilingual parity, and vector A4 PDF/CSV/TXT dossier exports, plus an Expo mobile app and Docker/Kubernetes deployment.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
+      <img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Clerk-6C47FF?style=flat-square&logo=clerk&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+      <img src="https://img.shields.io/badge/IBM_watsonx-052FAD?style=flat-square&logo=ibm&logoColor=white"/>
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/>
+    </td>
+    <td width="50%" valign="top">
       <h3>🛡️ <a href="https://yatra-shield-eta.vercel.app/">YatraShield</a></h3>
       <img src="https://img.shields.io/badge/AI--Powered-Tourist%20Safety-brightgreen?style=flat-square"/>
       <img src="https://img.shields.io/badge/Status-Live-blue?style=flat-square"/>
@@ -93,6 +116,26 @@ I bridge the gap between AI integration and full-stack implementation. I don't j
       <img src="https://img.shields.io/badge/Gemini_AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/>
       <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white"/>
       <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔥 <a href="https://github.com/Sharan-Sanadi/agnidrishti-ai">Agnidrishti</a></h3>
+      <img src="https://img.shields.io/badge/Thermal%20Intelligence-Satellite%20AI-orange?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Status-Active-blue?style=flat-square"/>
+      <br/><br/>
+      An AI-powered industrial fire and thermal-source detection system that analyzes satellite hotspot data, temporal persistence, and industrial context to identify potentially hazardous industrial thermal events.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+      <img src="https://img.shields.io/badge/PostGIS-336791?style=flat-square&logo=postgresql&logoColor=white"/>
+      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+      <img src="https://img.shields.io/badge/SHAP-Explainable_AI-8B5CF6?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+      <img src="https://img.shields.io/badge/NASA_FIRMS-VIIRS-E03C31?style=flat-square&logo=nasa&logoColor=white"/>
     </td>
     <td width="50%" valign="top">
       <h3>🧠 <a href="https://cogniflow-ai.vercel.app/">CogniFlow AI</a></h3>
@@ -110,37 +153,6 @@ I bridge the gap between AI integration and full-stack implementation. I don't j
       <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white"/>
     </td>
   </tr>
-    <tr>
-      <td width="50%" valign="top">
-        <h3>💳 <a href="https://github.com/Sharan-Sanadi/Credit-Card-Fraud-Detection">Credit Card Fraud Detection</a></h3>
-        <img src="https://img.shields.io/badge/Machine%20Learning-Classification-orange?style=flat-square"/>
-        <img src="https://img.shields.io/badge/Class%20Imbalance-0.173%25-red?style=flat-square"/>
-        <br/><br/>
-        An end-to-end Machine Learning project to detect fraudulent credit card transactions, using robust validation strategies and pipeline design to handle extreme class imbalance.
-        <br/><br/>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-        <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-      </td>
-      <td width="50%" valign="top">
-        <h3>🔥 <a href="https://github.com/Sharan-Sanadi/agnidrishti-ai">Agnidrishti</a></h3>
-        <img src="https://img.shields.io/badge/Thermal%20Intelligence-Satellite%20AI-orange?style=flat-square"/>
-        <img src="https://img.shields.io/badge/Status-Active-blue?style=flat-square"/>
-        <br/><br/>
-        An AI-powered industrial fire and thermal-source detection system that analyzes satellite hotspot data, temporal persistence, and industrial context to identify potentially hazardous industrial thermal events.
-        <br/><br/>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-        <img src="https://img.shields.io/badge/PostGIS-336791?style=flat-square&logo=postgresql&logoColor=white"/>
-        <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-        <img src="https://img.shields.io/badge/SHAP-Explainable_AI-8B5CF6?style=flat-square"/>
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-        <img src="https://img.shields.io/badge/NASA_FIRMS-VIIRS-E03C31?style=flat-square&logo=nasa&logoColor=white"/>
-      </td>
-    </tr>
 </table>
 
 ---
