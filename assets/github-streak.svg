@@ -12,9 +12,9 @@
 
   <!-- Left Column: Total Contributions -->
   <g transform="translate(82.5, 0)">
-    <text x="0" y="80" text-anchor="middle" class="val-primary">948</text>
+    <text x="0" y="80" text-anchor="middle" class="val-primary">954</text>
     <text x="0" y="115" text-anchor="middle" class="lbl-primary">Total Contributions</text>
-    <text x="0" y="145" text-anchor="middle" class="sub-range">Dec 15 - Dec 15</text>
+    <text x="0" y="145" text-anchor="middle" class="sub-range">Dec 16 - Dec 16</text>
   </g>
 
   <!-- Center Column: Current Streak with Flame Ring -->
